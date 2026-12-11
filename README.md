@@ -136,3 +136,8 @@ Proposals and the members' room are for members: ask the technical steward for a
 ---
 
 <p align="center"><sub>Gathered from psanctuary.org's own words. The church is welcome to reshape this space whenever it's ready.</sub></p>
+
+<p align="center">
+  <img alt="Psanctuary Church on GitHub as a constellation: fifteen small stars arrive one by one and join into a single constellation, one star for each repository." src="https://raw.githubusercontent.com/psanctuarychurch/.github/main/profile/assets/banner-constellation.svg" width="100%">
+</p>
+<p align="center"><sub>One star for each repository.</sub></p>
