@@ -5,9 +5,10 @@
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/psanctuarychurch/.github/main/profile/assets/banner-spore.svg">
-    <img alt="Psanctuary Church on GitHub: the church's home on GitHub, kept in order and out in the open. Rooted in sincerity, cultivated by the mushroom." src="https://raw.githubusercontent.com/psanctuarychurch/.github/main/profile/assets/banner-paper.svg" width="100%">
+    <img alt="Psanctuary Church on GitHub: a violet spore print with a gold ring, seen as a rose window inside a pointed arch; gold light falls across a stone floor, two candles burn beside it, and the same threads of mycelium run beneath the floor. The church's home on GitHub, kept in order and out in the open. Rooted in sincerity, cultivated by the mushroom." src="https://raw.githubusercontent.com/psanctuarychurch/.github/main/profile/assets/banner-paper.svg" width="100%">
   </picture>
 </p>
+<p align="center"><sub><a href="https://psanctuarychurch.github.io/replay/">Play it again</a></sub></p>
 
 <p align="center">
   <a href="https://www.psanctuary.org"><img alt="Website: psanctuary.org" src="https://img.shields.io/badge/website-psanctuary.org-E2B45A?style=flat-square"></a>
@@ -140,4 +141,4 @@ Proposals and the members' room are for members: ask the technical steward for a
 <p align="center">
   <img alt="Psanctuary Church on GitHub as a constellation: fifteen small stars arrive one by one and join into a single constellation, one star for each repository." src="https://raw.githubusercontent.com/psanctuarychurch/.github/main/profile/assets/banner-constellation.svg" width="100%">
 </p>
-<p align="center"><sub>One star for each repository.</sub></p>
+<p align="center"><sub>One star for each repository. <a href="https://psanctuarychurch.github.io/replay/">Play it again</a> · it also plays again by itself every three minutes</sub></p>
