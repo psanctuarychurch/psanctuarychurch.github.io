@@ -26,11 +26,11 @@
 In the church's own words, Psanctuary is "an inter-tradition church built on growing together with
 a sincere sacred mushroom practice rooted in spiritual autonomy":
 
-> We are a non-profit mushroom church and psilocybin is our sacrament. Unlike anything else in the
+> We are a non-profit mushroom church and the sacred mushroom is our sacrament. Unlike anything else in the
 > psychedelic ecosystem, Psanctuary offers a model centered on spiritual autonomy, peer support, and
 > communal care. No gurus or celebrity shamans here. Just a sincere community, sharing wisdom.
 >
-> <sub>From [psanctuary.org](https://www.psanctuary.org). The church's standing is set out in its own
+> <sub>From the description of [psanctuary.org](https://www.psanctuary.org)'s home page, read December 24, 2026. The church's standing is set out in its own
 > [legal notice](https://www.psanctuary.org/legal-notice).</sub>
 
 ## <img src="https://raw.githubusercontent.com/psanctuarychurch/.github/main/profile/assets/icons/landmark.svg" width="24" height="24" alt=""> Two organizations, one church
