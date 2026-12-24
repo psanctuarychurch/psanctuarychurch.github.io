@@ -142,3 +142,5 @@ Proposals and the members' room are for members: ask the technical steward for a
   <img alt="Psanctuary Church on GitHub as a constellation: fifteen small stars arrive one by one and join into a single constellation, one star for each repository." src="https://raw.githubusercontent.com/psanctuarychurch/.github/main/profile/assets/banner-constellation.svg" width="100%">
 </p>
 <p align="center"><sub>One star for each repository. <a href="https://psanctuarychurch.github.io/replay/">Play it again</a> · it also plays again by itself every three minutes</sub></p>
+
+<p align="center"><sub><a href="https://github.com/psanctuarychurch/.github/blob/main/DISCLAIMER.md">Disclaimer: offered as it is, in plain words</a></sub></p>
