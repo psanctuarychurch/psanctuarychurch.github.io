@@ -257,6 +257,14 @@
           note: "The church's own giving page. In psanctuary.org's words: “Your donation supports the right to spiritual connection through entheogens and supports a growing community preserving and sharing practices with sacred mushrooms.”",
         },
       ],
+      // The window every "Donate" link at the foot of a page opens (give-window/give-window.js). It shows
+      // the ways in `give` above and the note below; these are only its own few words.
+      window: {
+        eyebrow: "Donate",
+        title: "Ways to give",
+        more: "Receipts and taxes, thanks by name, and a preview of giving with crypto are on the giving page.",
+        page: "Open the giving page",
+      },
       disclaimer: {
         title: "Please note",
         text: "Gifts are made on psanctuary.org, through the church's own checkout. This GitHub page doesn't take payments and never sees payment details. Questions about giving go to <a href=\"mailto:info@psanctuary.org\">info@psanctuary.org</a>.",
@@ -460,6 +468,9 @@
         "New here? You'll see how to join. Members land on their dashboard.": "¿Eres nuevo? Verás cómo unirte. Los miembros llegan a su panel.",
         "Sneak peek": "Un adelanto",
         "Profiles and posts on open protocols like Lens and Farcaster, so what members share stays theirs.": "Perfiles y publicaciones en protocolos abiertos como Lens y Farcaster, para que lo que comparten los miembros siga siendo suyo.",
+        "Ways to give": "Formas de dar",
+        "Receipts and taxes, thanks by name, and a preview of giving with crypto are on the giving page.": "Los recibos e impuestos, los agradecimientos por nombre y una vista previa de cómo dar con cripto están en la página de donaciones.",
+        "Open the giving page": "Abrir la página de donaciones",
         "Give through psanctuary.org": "Da a través de psanctuary.org",
         "Give on psanctuary.org": "Dar en psanctuary.org",
         "The church's own giving page. In psanctuary.org's words: “Your donation supports the right to spiritual connection through entheogens and supports a growing community preserving and sharing practices with sacred mushrooms.”": "La propia página de donaciones de la iglesia. En palabras de psanctuary.org (en inglés): “Your donation supports the right to spiritual connection through entheogens and supports a growing community preserving and sharing practices with sacred mushrooms.”",
